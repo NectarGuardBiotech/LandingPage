@@ -301,6 +301,6 @@ class Component extends DCLogic { renderVals() { return {}; } }
 window.mountDC(document.getElementById("sec-Home5"),"tpl-5",Component);})();
  }
  function fit(){var w=document.documentElement.clientWidth;var s=document.getElementById('site');
-  if(w>=1100){ if(!mounted){mounted=true;mountDesktop();if(window.NGVoices)setTimeout(NGVoices,0);} s.style.zoom=Math.min(w/1440,2); } }
+  if(w>=0){ if(!mounted){mounted=true;mountDesktop();if(window.NGVoices)setTimeout(NGVoices,0);} s.style.zoom=Math.min(w/1440,2); } }
  window.addEventListener('resize',fit);fit();
 })();
