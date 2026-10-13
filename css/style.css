@@ -323,6 +323,38 @@ html{scroll-behavior:smooth;background:#FFFFFF;overflow-x:hidden}
 .ng-show.dark img{filter:drop-shadow(0 12px 18px rgba(0,0,0,.45))}
 .ng-show.m{height:360px;flex:none;padding:26px 20px 26px}
 @keyframes ngIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-/* layout: every device (phone, tablet, laptop) shows the same full design, scaled to the screen width */
+/* layout switch: phones + portrait tablets get the mobile layout, laptops/desktops the full design */
 
-.m{display:none!important}
+@media (min-width:900px){.m{display:none!important}}
+@media (max-width:899px){#site{display:none!important}}
+
+/* ---- mobile: Our Story + Our Team ---- */
+.ms-hero{position:relative;background:#1A120C;color:#fff;overflow:hidden;padding:56px 20px 64px}
+.ms-hero>img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.28}
+.ms-hero .in{position:relative;display:flex;flex-direction:column;gap:18px}
+.ms-pill{align-self:flex-start;font-size:11px;font-weight:800;letter-spacing:.24em;padding:7px 14px;border-radius:999px;background:rgba(233,194,122,.16);color:#E9C27A}
+.ms-h{margin:0;font-size:clamp(30px,8.4vw,44px);line-height:1.08;font-weight:800;letter-spacing:-.04em}
+.ms-h span{color:#E9C27A}
+.ms-p{margin:0;font-size:16px;line-height:1.6;color:rgba(255,255,255,.82)}
+.ms-hero .circle{width:min(62vw,260px);aspect-ratio:1;border-radius:999px;padding:7px;background:rgba(233,194,122,.25);align-self:center;margin-top:8px}
+.ms-hero .circle img{width:100%;height:100%;border-radius:999px;object-fit:cover;object-position:center 35%;display:block}
+.ms-paper{background:#EFE6D4;background-image:radial-gradient(rgba(74,54,38,.06) 1px,transparent 1px);background-size:6px 6px;padding:48px 20px 56px}
+.ms-paper .k{text-align:center;font-size:11px;font-weight:800;letter-spacing:.24em;color:#8A6A2F;margin:0 0 30px}
+.ms-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px 16px}
+.ms-m{display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px}
+.ms-m .c{width:100%;max-width:170px;aspect-ratio:1;border-radius:999px;padding:5px;background:#EFE6D4;box-shadow:0 0 0 2px rgba(74,54,38,.35),0 14px 26px rgba(60,40,20,.25)}
+.ms-m .c img{width:100%;height:100%;border-radius:999px;object-fit:cover;display:block}
+.ms-m h3{margin:4px 0 0;font-size:17px;line-height:1.2;font-weight:800;color:#2A1D14}
+.ms-m p{margin:0;font-size:14px;line-height:1.45;color:#5A4A3A}
+.ms-close{background:#0A2E1B;color:#fff;padding:56px 20px 64px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:22px}
+.ms-close p{margin:0;font-size:clamp(24px,6.6vw,34px);line-height:1.18;font-weight:800;letter-spacing:-.03em}
+.ms-close p span{color:#B5E14C}
+.ms-close a{display:inline-flex;padding:15px 26px;border-radius:999px;background:#B5E14C;color:#0A2E1B;font-size:16px;font-weight:800;text-decoration:none}
+.mt{position:relative;width:100%;aspect-ratio:1440/1560;background:#1A120C url(../images/team-plant.jpg) center/cover no-repeat;overflow:hidden}
+.mt .ttl{position:absolute;left:5%;top:3.5%;margin:0;font-size:clamp(26px,7vw,40px);font-weight:800;letter-spacing:-.04em;color:#0A2E1B}
+.mt .p{position:absolute;transform:translate(-50%,-50%);border-radius:999px}
+.mt .p .ph{width:100%;height:100%;border-radius:999px;overflow:hidden;-webkit-mask-image:radial-gradient(circle,#000 67%,transparent 70.7%);mask-image:radial-gradient(circle,#000 67%,transparent 70.7%)}
+.mt .p img{width:100%;height:100%;object-fit:cover;display:block}
+.mt .p .nm{position:absolute;top:100%;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;white-space:nowrap;margin-top:2px}
+.mt .p .nm b{font-size:clamp(13px,3.7vw,22px);color:#fff;text-shadow:0 1px 4px rgba(0,0,0,.6),0 2px 12px rgba(0,0,0,.6)}
+.mt .p .nm small{font-size:clamp(8px,2.2vw,12px);font-weight:800;letter-spacing:.2em;color:#F6D58E;text-shadow:0 1px 4px rgba(0,0,0,.8)}
