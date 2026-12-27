@@ -16,7 +16,7 @@ window.NG_SITE_DATA = {
       "photo": "SEEDLING",
       "objective": "Deeper, stronger early roots",
       "needs": "A seed lives on its own reserves until the first roots take hold. How fast and how deep it roots decides how well the crop establishes.",
-      "urban": "Soak seeds or drench seedlings and new saplings when you pot them up. Always dilute. Terrace dose: [CONFIRM WITH R&D].",
+      "urban": "Soak seeds or drench seedlings and new saplings when you pot them up. Always dilute. Our team will confirm the dose for your terrace.",
       "farm": "Seed treatment to early establishment — seed treatment or early drench. 10 mL/L horticulture, 7 mL/L other crops, 5 mL/L shed net.",
       "calls": [
         {
@@ -59,7 +59,7 @@ window.NG_SITE_DATA = {
       "photo": "LEAF CANOPY",
       "objective": "Lush canopy and biomass",
       "needs": "The plant is building its factory — leaves, stems and canopy. Demand for nitrogen and chlorophyll-forming micronutrients is at its peak.",
-      "urban": "Foliar spray or pot drench while the plant is putting on leaves. Terrace dose: [CONFIRM WITH R&D].",
+      "urban": "Foliar spray or pot drench while the plant is putting on leaves. Our team will confirm the dose for your terrace.",
       "farm": "Active vegetative growth — foliar spray or drip. 10 / 7 / 5 mL/L by crop category.",
       "calls": [
         {
@@ -145,7 +145,7 @@ window.NG_SITE_DATA = {
       "photo": "YOUNG FRUIT",
       "objective": "Heavier, more marketable fruit",
       "needs": "Fruits are now the strongest pull in the plant. Their size depends on how much water, sugar and potassium can be moved into them.",
-      "urban": "Once tomatoes, chillies or lemons have set, support them as they size up. Terrace dose: [CONFIRM WITH R&D].",
+      "urban": "Once tomatoes, chillies or lemons have set, support them as they size up. Our team will confirm the dose for your terrace.",
       "farm": "Fruit sizing and bulk filling. Match dose to crop category; record batch, dose and timing.",
       "calls": [
         {
@@ -188,7 +188,7 @@ window.NG_SITE_DATA = {
       "photo": "RIPE FRUIT",
       "objective": "Brix, firmness and shelf life",
       "needs": "The final weeks decide colour, sweetness, firmness — and how long the harvest lasts after picking.",
-      "urban": "The last stretch before you pick — for flavour and colour. Terrace dose: [CONFIRM WITH R&D].",
+      "urban": "The last stretch before you pick — for flavour and colour. Our team will confirm the dose for your terrace.",
       "farm": "Fruit development and ripening — aimed at Brix, firmness and shelf life for market and export.",
       "calls": [
         {
